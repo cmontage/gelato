@@ -95,6 +95,12 @@ bun run build
 # 运行 Rust 后端单元测试
 cargo test --manifest-path src-tauri/Cargo.toml
 
-# 编译单文件正式版 (输出至 src-tauri/target/release/gelato.exe)
+# 编译单文件正式版 (输出至 src-tauri/target/release/gelato.exe 与 gelato-x64.zip)
 bun run tauri:build
 ```
+
+---
+
+## 开源许可
+
+本项目基于 [MIT License](./LICENSE) 开源。

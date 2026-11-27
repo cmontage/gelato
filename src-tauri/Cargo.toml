@@ -3,6 +3,7 @@ name = "gelato"
 version = "0.1.0"
 description = "Gelato — Bazaar-inspired Scoop App Store & Toolbox"
 authors = ["cmontage"]
+license = "MIT"
 edition = "2021"
 
 [lib]
