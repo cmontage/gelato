@@ -1,0 +1,28 @@
+{
+    "version": "0.1.0",
+    "description": "Gelato — A modern, Bazaar-inspired portable GUI app store and toolbox for Scoop",
+    "homepage": "https://github.com/cmontage/gelato",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/cmontage/gelato/releases/download/v0.1.0/gelato-x64.zip",
+            "hash": "REPLACE_WITH_SHA256"
+        }
+    },
+    "bin": "gelato.exe",
+    "shortcuts": [
+        [
+            "gelato.exe",
+            "Gelato"
+        ]
+    ],
+    "persist": "data",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/cmontage/gelato/releases/download/v$version/gelato-x64.zip"
+            }
+        }
+    }
+}
