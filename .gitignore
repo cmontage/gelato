@@ -26,6 +26,8 @@ dist-ssr/
 # Rust / Tauri build & generated artifacts
 /src-tauri/target/
 /src-tauri/gen/
+/gelato-x64.zip
+gelato-*.zip
 
 # Editor & IDE
 .vscode/*
