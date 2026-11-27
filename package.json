@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "tauri": "tauri",
     "tauri:dev": "tauri dev",
-    "tauri:build": "tauri build --no-bundle"
+    "tauri:build": "tauri build --no-bundle && bun run package:zip",
+    "package:zip": "powershell -NoProfile -Command \"Compress-Archive -Path 'src-tauri/target/release/gelato.exe' -DestinationPath 'gelato-x64.zip' -Force\" && node -e \"const fs=require('fs'),c=require('crypto');console.log('gelato-x64.zip SHA256:',c.createHash('sha256').update(fs.readFileSync('gelato-x64.zip')).digest('hex').toUpperCase())\""
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.13.12",
